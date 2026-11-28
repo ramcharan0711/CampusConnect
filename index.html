@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CampusConnect helps university students discover events and register for campus activities.">
+    <meta name="theme-color" content="#192951">
+
+    <title>CampusConnect | University Events</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header" id="home">
+        <h1>CampusConnect</h1>
+        <p>Your University. Your Activities. Your Community.</p>
+
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#events">Events</a>
+            <a href="#activities">Activities</a>
+            <a href="#register">Register</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" aria-labelledby="welcome-heading">
+            <h2 id="welcome-heading">Welcome to CampusConnect!</h2>
+
+            <p>
+                Discover exciting university events and connect with fellow students.
+            </p>
+
+            <a class="explore" href="#events">Explore Events</a>
+        </section>
+
+        <section class="events" id="events" aria-labelledby="events-heading">
+
+            <h2 id="events-heading">Upcoming University Events</h2>
+
+            <div class="event-grid">
+
+                <article class="event-card">
+                    <span class="event-icon" aria-hidden="true">&lt;/&gt;</span>
+                    <h3>Technical Symposium</h3>
+                    <p>15 December</p>
+                </article>
+
+                <article class="event-card">
+                    <span class="event-icon music" aria-hidden="true">♫</span>
+                    <h3>Cultural Fest</h3>
+                    <p>20 December</p>
+                </article>
+
+                <article class="event-card">
+                    <span class="event-icon trophy" aria-hidden="true">🏆</span>
+                    <h3>Sports Meet</h3>
+                    <p>28 December</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="registration" id="register" aria-labelledby="register-heading">
+
+            <h2 id="register-heading">Student Event Registration</h2>
+
+            <form id="registration-form">
+
+                <div class="form-field">
+                    <label for="full-name">Full Name</label>
+                    <input
+                        id="full-name"
+                        name="fullName"
+                        type="text"
+                        placeholder="Enter your name"
+                        autocomplete="name"
+                        required
+                    >
+                </div>
+
+                <div class="form-field">
+                    <label for="email">Email Address</label>
+                    <input
+                        id="email"
+                        name="email"
+                        type="email"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <div class="form-field">
+                    <label for="department">Department</label>
+
+                    <select id="department" name="department" required>
+                        <option value="" selected disabled>Select Department</option>
+                        <option>CSE</option>
+                        <option>CSE (AI & ML)</option>
+                        <option>ECE</option>
+                        <option>EEE</option>
+                        <option>Mechanical</option>
+                        <option>Civil</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <fieldset class="form-field">
+                    <legend>Year of Study</legend>
+
+                    <div class="choices">
+                        <label>
+                            <input type="radio" name="year" value="First Year" required>
+                            First Year
+                        </label>
+
+                        <label>
+                            <input type="radio" name="year" value="Second Year">
+                            Second Year
+                        </label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-field">
+                    <legend>Select Activities</legend>
+
+                    <div class="choices">
+                        <label>
+                            <input type="checkbox" name="activities" value="Technical">
+                            Technical
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="activities" value="Cultural">
+                            Cultural
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="activities" value="Sports">
+                            Sports
+                        </label>
+                    </div>
+                </fieldset>
+
+                <button type="submit">Submit Registration</button>
+
+                <p id="form-message" role="status" aria-live="polite"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer id="contact">
+        <h2>Contact Us</h2>
+        <p>University email and phone information</p>
+        <p class="copyright">&copy; 2026 CampusConnect</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
